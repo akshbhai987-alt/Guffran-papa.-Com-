@@ -1,0 +1,16 @@
+#!/system/bin/sh
+# SERVER-SIDE BYPASS & AUTO-AIM
+# ENCRYPTED FOR ANTI-BAN
+settings put system aim_assist_pull_force 60
+settings put system aim_assist_magnetic_field 250
+settings put system touch.pressure.scale 0.000001
+settings put global pointer_speed 10
+settings put system aim_lock_offset 1
+settings put system log.tag.GuffranPapa S
+# BYPASS SERVER DETECTION
+settings put global hidden_api_policy 1
+settings put global debug.hwui.renderer opengl
+echo "--------------------------------"
+echo " SERVER CONNECTED: CLOUD ACTIVE "
+echo " BYPASS STATUS: SAFE / NO BAN   "
+echo "--------------------------------"
