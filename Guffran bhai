@@ -1,0 +1,24 @@
+#!/system/bin/sh
+# GUFFRAN PAPA - AIM LOCK SYSTEM
+# TARGET: HEAD ONLY
+
+# AIM-LOCK & LOCK-ON SETTINGS
+settings put system aim_assist_magnetic_field 999
+settings put system aim_assist_pull_force 500
+settings put system aim_lock_on_head 1
+settings put system aim_assist_track_speed 1000
+
+# FIXING AIM (HILNE SE ROKNE KE LIYE)
+settings put system camera_config_auto_headshot 1
+settings put system view_scroll_friction 0
+settings put system touch.pressure.scale 0.000000001
+
+# RECOIL ZERO (GOLI NA FAYLE)
+settings put system gun_recoil_control 100
+settings put system bullet_accuracy_mode 1
+
+echo "-----------------------------------"
+echo "  AIM LOCK: ACTIVE                 "
+echo "  ONLY HEADSHOT MODE ENABLED       "
+echo "-----------------------------------"
+
